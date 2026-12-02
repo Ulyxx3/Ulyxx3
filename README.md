@@ -74,8 +74,8 @@ A tool suite for streamers to showcase their music in style.
 - **[aredl-extension](https://github.com/Ulyxx3/aredl-extension)**: Browser extension to track my beaten Extreme Demons on [AREDL](https://aredl.net/) and [Pointercrate](https://pointercrate.com/demonlist/). [JavaScript]
 - **[DLFR](https://github.com/Ulyxx3/DLFR)**: Google Sheets automation for the French Demonlist. [JavaScript]
 - **[Boussoled](https://github.com/Ulyxx3/Boussoled)**: Interactive compass ([Ether](https://github.com/lilouhldmnn) project for Esadhar) [JavaScript].
-- **[yt-donation-converter](https://github.com/Ulyxx3/yt-donation-converter)**: YouTube Donation converter, converts donations in chat in whatever currency you choose. [Javascript]
-- **[WikiMasters-proba](https://github.com/Ulyxx3/WikiMasters-proba)**: [WikiMasters](https://www.wiki-masters.com) Extension that tells you the probability in the site. [Javascript]
+- **[yt-donation-converter](https://github.com/Ulyxx3/yt-donation-converter)**: YouTube Donation converter, converts donations in chat in whatever currency you choose. [JS]
+- **[WikiMasters-proba](https://github.com/Ulyxx3/WikiMasters-proba)**: [WikiMasters](https://www.wiki-masters.com) Extension that tells you the probability in the site. [JS]
 
 #### Web & Community
 - **[games_ideas](https://github.com/Ulyxx3/games_ideas)**: Website for choosing a video game for playing with friends [PHP/JS]
