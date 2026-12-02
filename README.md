@@ -51,7 +51,7 @@ Minecraft shaderpack inspired by **Complementary**, **Photon**, **Iteration**, a
 A tool suite for streamers to showcase their music in style.
 
 - **[OSMV](https://github.com/StreamMusicViewer/OSMV)**: Feature-packed OBS extension with real-time metadata and album art (Rust & QML, Windows/Linux). [C++]
-- **[OBSMV](https://github.com/StreamMusicViewer/OBSMV)**: Native OSB extension with true audio visualizer (less customizability on other options but you can put only the visualizer) [C++]
+- **[OBSMV](https://github.com/StreamMusicViewer/OBSMV)**: Native OSB extension with true audio visualizer (less customizability on other options but you can put only the visualizer) [C/C++]
 - **[OSMV-lite](https://github.com/StreamMusicViewer/OSMV-lite)**: Lightweight OBS widget using Windows Media Control (<5MB RAM, ~0% CPU,). [C++]
 - **[OSMV Website](https://github.com/StreamMusicViewer/site)**: Official website and documentation. [HTML,CSS,JS]
 
@@ -78,6 +78,7 @@ A tool suite for streamers to showcase their music in style.
 - **[WikiMasters-proba](https://github.com/Ulyxx3/WikiMasters-proba)**: [WikiMasters](https://www.wiki-masters.com) Extension that tells you the probability in the site. [Javascript]
 
 #### Web & Community
+- **[games_ideas](https://github.com/Ulyxx3/games_ideas)**: Website for choosing a video game for playing with friends [PHP/JS]
 - **[VersuSite](https://github.com/Ulyxx3/VersuSite)**: Matchup tournament platform to decide your favorite things. [Javascript]
 - **[lg-discord](https://github.com/Ulyxx3/lg-discord)**: Werewolf game master bot for Discord in French. [Pyhton]
 - **[ulyxx3.github.io](https://github.com/Ulyxx3/ulyxx3.github.io)**: Personal portfolio site. [Typescript]
