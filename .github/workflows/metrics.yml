@@ -44,6 +44,6 @@ jobs:
           plugin_languages_indepth: yes # Analyse en profondeur pour un calcul précis
           plugin_languages_analysis_timeout: 15
           plugin_languages_categories: markup, programming
-          plugin_languages_limit: 8 # Maximum supporté par le template SVG (top 8 des langages de programmation)
+          plugin_languages_limit: 0 # 0 désactive la limite pour afficher tous les langages
           plugin_languages_other: no # Ne crée pas de catégorie "Other" pour afficher tous les vrais langages
           plugin_languages_threshold: 0%
