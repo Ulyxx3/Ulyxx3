@@ -6,21 +6,29 @@ on:
     - cron: "0 0 * * *"
   # Permet de lancer manuellement le workflow depuis l'onglet Actions
   workflow_dispatch:
-  # Relance la génération lors d'un push sur la branche principale
+  # Relance la génération uniquement lors d'une modification de ce workflow
   push:
     branches: ["main"]
+    paths:
+      - ".github/workflows/metrics.yml"
 
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
       - name: Generate Languages Metrics
-        uses: lowlighter/metrics@latest
+        uses: StreamMusicViewer/metrics@master
         with:
           # Personal Access Token (PAT) avec permissions read:org et repo
           token: ${{ secrets.METRICS_TOKEN }}
+          use_prebuilt_image: yes
+          retries: 1
+          retries_delay: 30
+          retries_output_action: 1
+          retries_delay_output_action: 30
 
           user: Ulyxx3
           template: classic
